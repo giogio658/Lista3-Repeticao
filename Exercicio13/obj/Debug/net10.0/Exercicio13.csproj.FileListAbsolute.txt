@@ -1,0 +1,14 @@
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\bin\Debug\net10.0\Exercicio13.exe
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\bin\Debug\net10.0\Exercicio13.deps.json
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\bin\Debug\net10.0\Exercicio13.runtimeconfig.json
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\bin\Debug\net10.0\Exercicio13.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\bin\Debug\net10.0\Exercicio13.pdb
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.AssemblyInfoInputs.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.AssemblyInfo.cs
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.csproj.CoreCompileInputs.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\refint\Exercicio13.dll
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.pdb
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\Exercicio13.genruntimeconfig.cache
+C:\Users\Eduardo\Desktop\Drive\PAPIRO\Aulas CSA\Trabalho externo\Giovanne\Lista3-Repeticao\Exercicio13\obj\Debug\net10.0\ref\Exercicio13.dll
